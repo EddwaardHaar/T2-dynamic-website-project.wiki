@@ -2,7 +2,7 @@
 
 Welcome to the T2-dynamic-website-project wiki! This page contains important information about the website and its functionality.
 
-The project was carried out using the **SCRUM ** method which means at the end of each week, there is something for out team to demonstrate. Our team can decide what features/services/elements we want to implement. 
+The project was carried out using the **SCRUM** method which means at the end of each week, there is something for out team to demonstrate. Our team can decide what features/services/elements we want to implement. 
 
 <ins>The minimum requirements for our web pages are as below:</ins>
 
