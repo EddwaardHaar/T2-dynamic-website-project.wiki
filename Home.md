@@ -2,6 +2,16 @@
 
 Welcome to the T2-dynamic-website-project wiki! This page contains important information about the website and its functionality.
 
+The project was carried out using the SCRUM method which means at the end of each week, there is something for out team to demonstrate. Our team can decide what features/services/elements we want to implement. 
+
+<ins>The minimum requirements for our web pages are as below:</ins>
+
+* Project Plan: A simple description of the feature(s) that we plan to implement.
+* Database design: Database design in our project repository, table names and possible relationships between your tables 
+* Implementation of CRUD base functionality in our web page. 
+* Relevant Form(s) with JavaScript validation.
+* JavaScript event handlers for HTML elements. 
+
 ## Purpose
 The objective of the project work is to apply skills that we have learned in the Web Programming courses to add features to your websites. The features are added to the website we build in the previous project `T2-static-website-project`. The website is a database-driven website that is there are certain features that utilize databases.
 
@@ -19,7 +29,7 @@ Skater brand website / shop
 - Shop page
 - Blog
 #### Color Palette
-- Background color (#FBFFFF)
+- Background color #FBFFFF `#FBFFFF`
 - Text color (#001F23)
 - Borders/Buttons (#F8C765, #E3492B, #275A53)
 #### Teamwork Practices
