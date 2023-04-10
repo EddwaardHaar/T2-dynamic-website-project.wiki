@@ -10,6 +10,13 @@ To get started with skate e-commerce website, you'll need to follow these steps:
 
 5. Update the database connection details in the config.php file located in the includes directory. Modify the following lines of code to match your server environment settings:
 
+```php
+define('DB_HOST', 'localhost');
+define('DB_USER', 'your-username');
+define('DB_PASS', 'your-password');
+define('DB_NAME', 'myecommercesite');
+```
+
 6. Open the index.php file in your web browser to view the website.
 
 **Note:** _Make sure that your local server environment is running before attempting to view the website._
