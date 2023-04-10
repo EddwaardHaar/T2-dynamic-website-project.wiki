@@ -29,9 +29,9 @@ Skater brand website / shop
 - Shop page
 - Blog
 #### Color Palette
-- Background color #FBFFFF `#FBFFFF`
-- Text color (#001F23)
-- Borders/Buttons (#F8C765, #E3492B, #275A53)
+- Background color ![#FBFFFF](https://placehold.co/15x15/FBFFFF/FBFFFF.png) `#FBFFFF`
+- Text color ![#001F23](https://placehold.co/15x15/001F23/001F23.png) `#001F23`
+- Borders/Buttons ![#F8C765](https://placehold.co/15x15/F8C765/F8C765.png) `#F8C765` ![#E3492B](https://placehold.co/15x15/E3492B/E3492B.png) `#E3492B` ![#275A53](https://placehold.co/15x15/275A53/275A53.png) `#275A53`
 #### Teamwork Practices
 - Github for a version control and work flow 
 - 2x a day meetups online (Discord) 
