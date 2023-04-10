@@ -1,4 +1,3 @@
-#Home
 <img width="664" alt="image" src="https://user-images.githubusercontent.com/72867281/230916786-f2ea92d0-3eac-4d64-b8f3-830aa3175e3c.png">
 
 Welcome to the T2-dynamic-website-project wiki! This page contains important information about the website and its functionality.
